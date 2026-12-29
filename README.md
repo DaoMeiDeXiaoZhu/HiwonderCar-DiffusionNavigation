@@ -2,14 +2,13 @@
 
 用键盘示范一条室内路线，让幻尔 ROS 2 小车学习在障碍物之间选择前进速度和转向。实验采用固定起点与终点，部分采集回合会调整障碍物的位置。当前策略根据近期激光雷达观测输出速度指令。
 
-<p align="center">
-  <a href="https://daomeidexiaozhu.github.io/HiwonderCar-DiffusionNavigation/"><img src="docs/preview.webp" width="270" alt="幻尔小车在室内障碍物之间行驶，点击播放完整视频"></a>
-</p>
+## 效果展示 · 专家数据采集
 
-<p align="center">
-  <a href="https://daomeidexiaozhu.github.io/HiwonderCar-DiffusionNavigation/"><strong>▶ 在线播放完整演示</strong></a>　·　<a href="https://daomeidexiaozhu.github.io/HiwonderCar-DiffusionNavigation/DP.mp4">下载 DP.mp4</a><br>
-  720 × 1280　·　30 fps　·　1 分 29 秒
-</p>
+[![幻尔小车数据采集界面，点击播放横屏视频](docs/preview.webp)](https://daomeidexiaozhu.github.io/HiwonderCar-DiffusionNavigation/)
+
+**[▶ 播放数据采集视频](https://daomeidexiaozhu.github.io/HiwonderCar-DiffusionNavigation/)**　横屏 · 51.6 秒
+
+**[↓ 下载真机导航演示](https://github.com/DaoMeiDeXiaoZhu/HiwonderCar-DiffusionNavigation/raw/refs/heads/main/downloads/DP-real-robot.mp4?download=1)**　竖屏 · 37.6 秒 · MP4
 
 ## 小车如何选择下一步动作
 
